@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+            <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y5P3FQ4YJZ"></script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-Y5P3FQ4YJZ');
+        </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polo Educativo Argentino</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+    <style>
+
+        /* 1. Reseteo Universal: Aplica el modelo de caja moderno */
+        /* Usa el selector universal (*) y los pseudoelementos (::before, ::after) */
+        *,
+        *::before, *::after {
+            box-sizing: border-box; /* ¡La clave de la Clase 2! */ margin: 0;
+            padding: 0;
+        }
+
+        
+        /* NUEVA SECCIÓN: Definición de Variables Globales */
+        :root {
+        /* Paleta de Colores del Diseño */ --color-fondo-principal: #1a202c; /* Gris oscuro / Fondo */ --color-texto-claro: #edf2f7; 
+        /* Texto principal */ 
+        /* Azul para botones y acentos */ --color-secundario-hover: #58a6ff; /* Azul para efecto hover */
+        /* Tipografías */ --font-body: "Inter", sans-serif; --font-heading: 'Playfair Display', serif; /* O la que haya elegido */
+        } 
+        /* 2. Estilos Globales: Aplicar Variables */ body {
+        font-family: var(--font-body); /* Usar variable para el cuerpo */
+        background-color: var(--color-fondo-principal);
+        color: var(--color-texto-claro);
+        }
+
+        /* 3. Estilos Específicos para Títulos (H1, H2) */ h1, h2, h3 {
+            font-family: var(--font-heading); /* Aplicar la nueva fuente a los títulos */
+        } 
+        /* 4. Estilos de Botón: Aplicar Variables */
+            .btn-primary {
+            background-color: var(--color-primario-azul); /* Aplicar azul primario */ transition:
+            background-color 0.3s ease;
+        } 
+            .btn-primary:hover {
+            background-color: var(--color-secundario-hover); /* Aplicar hover */
+        }
+
+        
+
+        .hero-content h1::after {
+            content: ""; /* Obligatorio, incluso vacío */
+            display: block; /* Convertir la línea en un bloque para darle ancho */width: 100px;
+            height: 4px;
+            background-color: #3182ce; /* Color azul primario */
+            margin: 10px auto 0 auto; /* Centrar la línea debajo del título */ border-radius: 2px;
+            }
+
+            /* 2. Estilos Globales (tomados de la Clase 1 y ajustados) */ 
+             body {
+                font-family: var(--font-body);
+                background-color: var(--color-fondo-principal); color:
+                var(--color-texto-claro);
+            
+            }
+            dropdown:hover .dropdown-menu { display: block; opacity: 1; transform: translateY(0); }
+            .dropdown-menu {
+                display: none;
+                opacity: 0;
+                transform: translateY(10px);
+                transition: all 0.3s ease;
+            } 
+            .glass-card {
+                background: rgba(30, 41, 59, 0.7);
+                backdrop-filter: blur(12px);
+                border: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            header, footer {
+                width: 100%;
+            } 
+            /* 3. Estilos Específicos para el Botón (Uso de Pseudoclase :hover) */
+            .btn-primary {
+                transition: background-color 0.3s ease;
+            }
+            .btn-primary:hover {
+                background-color: #58a6ff;
+            } 
+            /* 4. Ejemplo de Pseudoelemento: Línea decorativa debajo del H1 */
+            .hero-content h1::after {
+                content: ""; /* Obligatorio: la línea no tiene texto, pero debe existir */ display: block;
+                width: 100px;
+                height: 4px;
+                background-color: #3182ce;
+                margin: 10px auto 0 auto; /* 10px de margen superior, centrado horizontalmente */ border-radius: 2px;
+            } 
+            /* 5. Estilos de Paginación */
+            .hero-pagination span { 
+                display: inline-block;width: 10px;
+                height: 10px;
+                background-color: #555;
+                border-radius: 50%;
+                margin: 0 4px; cursor:
+                pointer;
+            }
+            .hero-pagination span:first-child {
+                background-color: #c9d1d9;
+            }
+
+            /* 6. Media Query NATIVA: Ajustes para Móviles Pequeños */
+            /* Se aplica cuando el ancho máximo de la pantalla es 640px (breakpoint 'sm' de Tailwind) */
+            @media screen and (max-width: 640px) {
+                /* Ajuste el tamaño del texto del logo en pantallas muy pequeñas */
+                .logo {
+                    font-size: 1.1rem !important; /* El !important es para forzar la sobrescritura */ letter-spacing: normal !important;
+                } 
+                /* Ocultar el ícono de búsqueda completamente en móviles pequeños si es necesario */
+                .search-icon { display: none;
+                }
+            }
+        
+            /* Animación para la llave cuando abre */
+            /* Botón de imagen para móvil */
+            #menu-btn-img {
+            width: 45px;
+            height: 45px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s ease, filter 0.3s ease;
+            border: 2px solid rgba(49, 130, 206, 0.5);
+            }
+            #menu-btn-img:active {
+            transform: scale(0.9);
+            filter: brightness(1.2);
+            } .h
+            ero-content h1::after {
+            content: ""; display: block; width: 100px; height: 4px;
+            background-color: #3182ce; margin: 10px auto 0 auto; border-radius: 2px;
+            }
+        
+    </style>
+</head>
+<body class="antialiased">
+    <header class="bg-gray-900 shadow-lg sticky top-0 z-10">
+        <div class="header-container max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <div class="logo text-xl font-bold text-white tracking-wider">
+                                <span class="text-blue-500">POLO EDUCATIVO</span> ARGENTINO
+            </div>
+            <nav class="main-nav hidden md:block">
+                <!-- Navegación Principal sticky -->
+                <nav class="sticky main-nav hidden md:block">
+                    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                    <!-- (puede ir logo aquí si quieres) -->
+                    <!-- CONTENEDOR DE LOS LINKS -->
+                    <div class="flex items-center gap-8">
+
+                        <!-- Inicio -->
+                        <div class="relative dropdown group py-4">
+                            <a href="about.html" class="text-slate-300 hover:text-blue-400 transition flex items-center gap-1">
+                                Home
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </a>
+                            <ul class="dropdown-menu absolute left-0 mt-2 w-48 bg-slate-800 rounded-xl shadow-2xl border border-slate-700 py-2">
+                                <li><a href="about.html" class="block px-4 py-2 hover:bg-slate-700 transition">Misión - Visión</a></li>
+                                <li><a href="about.html" class="block px-4 py-2 hover:bg-slate-700  transition">Nuestro Equipo</a></li>
+                            </ul>
+                    </div>
+
+                    <!-- About -->
+                    <div class="relative dropdown group py-4">
+                        <a href="about.html" class="text-slate-300 hover:text-blue-400 transition flex items-center gap-1">
+                            About
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <ul class="dropdown-menu absolute left-0 mt-2 w-48 bg-slate-800 rounded-xl shadow-2xl border border-slate-700 py-2">
+                            <li><a href="about.html" class="block px-4 py-2 hover:bg-slate-700 transition">Recursos</a></li>
+                            <li><a href="about.html" class="block px-4 py-2 hover:bg-slate-700 transition">Blog</a></li>
+                        </ul>
+                    </div>
+                     
+                    <!-- Services -->
+                    <a href="#services" class="text-gray-300 hover:text-blue-400 transition duration-150 p-2 rounded-lg">Services</a>
+                    
+                    <!-- Contact -->
+
+                    <a href="#contact" class="text-gray-300 hover:text-blue-400 transition duration-150 p-2 rounded-lg">Contact</a>
+                    </div>
+                </div>
+            </nav>
+            </nav>
+            <div class="flex items-center bg-slate-800/50 border border-slate-700 rounded-full px-4 py-2">
+                <input type="text" id="searchInput" placeholder="Buscar servicios..." class="bg-transparent border-none outline-none text-sm w-32 lg:w-48 text-white placeholder-slate-500">
+                <button onclick="filterServices()" class="text-slate-400 hover:text-blue-400">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                </button>
+            </div>
+            <!-- Imagen para activar menú en Móvil -->
+                <div class="md:hidden flex items-center">
+                    <button id="menu-toggle" class="focus:outline-none">
+                    <img id="menu-btn-img" src="https://images.unsplash.com/photo-1593062096033-9a26b09da705?q=80&w=100&auto=format&fit=crop" alt="Menú" onerror="this.src='https://via.placeholder.com/45?text=M'">
+                    </button>
+                </div>
+        </div>
+            <!-- Menú Móvil Desplegable -->
+            <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-t border-slate-800 overflow-hidden transition-all duration-300">
+                <div class="px-6 py-8 space-y-4">
+                    <a href="#" class="block text-2xl font-bold text-white border-b border-slate-800 pb-2">Home</a>
+                    <div class="pl-4 space-y-3 border-l-2 border-blue-500 my-2">
+                        <!-- Inicio -->
+                        <div class="relative dropdown group py-4">
+                    <a href="about.html" class="text-slate-300 hover:text-blue-400 transition flex items-center gap-1">
+                        Home
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </a>
+                        <ul class="dropdown-menu absolute left-0 mt-2 w-48 bg-slate-800 rounded-xl shadow-2xl border border-slate-700 py-2">
+                            <li><a href="about.html" class="block px-4 py-2 hover:bg-slate-700 transition">Misión - Visión</a></li>
+                            <li><a href="about.html" class="block px-4 py-2 hover:bg-slate-700 transition">Nuestro Equipo</a></li>
+                        </ul>
+                        </div>
+                        <!-- About -->
+                        <div class="relative dropdown group py-4">
+                            <a href="about.html" class="text-slate-300 hover:text-blue-400 transition flex items-center gap-1">
+                            About
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </a>
+                            <ul class="dropdown-menu absolute left-0 mt-2 w-48 bg-slate-800 rounded-xl shadow-2xl border border-slate-700 py-2">
+                                <li><a href="about.html" class="block px-4 py-2 hover:bg-slate-700 transition">Recursos</a></li>
+                                <li><a href="about.html" class="block px-4 py-2 hover:bg-slate-700 transition">Blog</a></li>
+                            </ul>
+                        </div>
+                    <!--<a href="#" class="block text-slate-400 hover:text-white transition">Misión - Visión</a>
+                    <a href="#" class="block text-slate-400 hover:text-white transition">Equipo</a>-->
+                </div>
+                <a href="#services" class="block text-2xl font-bold text-white border-b border-slate-800 pb-2">Servicios</a>
+                <a href="#contacto" class="block text-2xl font-bold text-white border-b border-slate-800 pb-2">Contacto</a>
+            </div>
+    </div>
+   
+    </header>
+    <main class="w-full">
+        <section class="hero-section bg-gray-800 flex flex-col items-center justify-center min-h-[70vh] text-center p-8 relative">
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+                    alt="Escritorio de trabajo tecnológico"
+                    class="w-full h-full object-cover opacity-20"
+                    loading="lazy">
+            </div>
+                <div class="hero-content max-w-4xl space-y-6">
+                    <!-- Elimine clases Tailwind como 'font-sans' o 'font-serif' si están presentes -->
+                    <h1 class="text-4xl sm:text-5xl font-extrabold text-white leading-tight relative">
+                        Bienvenidos al Polo Educativo Argentino
+                    </h1>
+                    <h2 class="text-2xl sm:text-3xl font-light text-blue-400 tracking-wide">
+                        Educación sin distancias
+                    </h2>
+                    <p class="text-gray-300 text-lg sm:text-xl max-w-3xl mx-auto">
+                        Nuestra plataforma te conecta con instituciones de todos los niveles y acerca la mejor capacitación a cada rincón del país.
+                    </p>
+                    <a href="#" class="btn-primary inline-block mt-4 px-8 py-3 bg-blue-600 text-white font-semibold rounded-full shadow-lg hover:shadow-xl uppercase text-sm tracking-wider">ver más</a>
+                </div>
+            </section>
+        <section id="services" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
+            <h2 class="text-4xl font-extrabold mb-12">Nuestra Propuesta Educativa</h2>
+                <!-- CONTENEDOR GRID -->
+                <div class="grid-container grid gap-8 grid-cols-1 md:grid-cols-3">
+                <!-- Ítem 1 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/foto-gratis/aula-virtual-espacio-estudio_23-2149178644.jpg?semt=ais_hybrid&w=740&q=80" alt="Icono Secundario a distancia">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">Secundario a Distancia</h3>
+                        <p class="text-gray-400">Título Oficial con Validez Nacional. <br>Apto para la universidad y el mundo laboral. Cursado y exámenes 100% virtuales.
+                    </div>
+                    <!-- Ítem 2 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/foto-gratis/experiencia-programacion-persona-que-trabaja-codigos-computadora_23-2150010125.jpg?semt=ais_hybrid&w=740&q=80" alt="Icono Desarrollo Web">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">Desarrollo Web + IA</h3>
+                        <p class="text-gray-400">Aprende HTML, CCS, JavaScript, Bootstrap y Figma con apoyo de IA (ChatGPT/Copilot). <br>3 Meses - Cursado online clases en vivo.
+                    </div>
+                    <!-- Ítem 3 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/foto-gratis/concepto-marketing-redes-sociales-marketing-aplicaciones_23-2150063140.jpg?semt=ais_hybrid&w=740&q=80" alt="Icono Redes Sociales">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">Gestión de Redes Sociales</h3>
+                        <p class="text-gray-400">Aprende a gestionar eficientemente Facebook, Instagram, TikTok y más. <br>4 Meses - Cursado online clases en vivo.
+                    </div>
+                <!-- Ítem 4 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/foto-gratis/cerca-al-nino-mientras-tiene-clase-educacion-tecnologica_23-2149123764.jpg?semt=ais_hybrid&w=740&q=80" alt="Icono Programación para niños">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">Programación para Niños</h3>
+                        <p class="text-gray-400">Introducción a la programación de forma divertida. Curso online autoasistido. <br>Duración: Ocho clases.
+                    </div>
+                    <!-- Ítem 5 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/fotos-premium/retrato-mujer-mayor-elegante-sueter-rojo-haciendo-gestos-que-muestran-simbolos-dedos_695242-22705.jpg?semt=ais_hybrid&w=740&q=80" alt="Icono Lengua de señas">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">Lengua de Señas</h3>
+                        <p class="text-gray-400">Comunicación inclusiva y accesible para todos. Curso online autoasistido. <br>Duración: Doce clases.
+                    </div>
+                    <!-- Ítem 6 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/fotos-premium/pistola-sobre-mesa-hombre-guantes-negros-balas-venta-drogas-ilegales-problemas-criminales-dolares-linea-policial-no-cruza-cinta_370059-4007.jpg?semt=ais_hybrid&w=740&q=80" alt="Icono Criminalística">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">Auxiliar en Criminalística</h3>
+                        <p class="text-gray-400">Formación introductoria en análisis criminal y técnicas forenses. Curso online autoasistido. Duración: Doce clases.
+                    </div>    
+                    <!-- Ítem 7 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/foto-gratis/rompecabezas-contenido-viral-bloques-iconos-aplicaciones_23-2147841385.jpg?semt=ais_hybrid&w=740&q=80" alt="Icono Community manager">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">Community Manager</h3>
+                        <p class="text-gray-400">Gestión profesional de Redes Sociales y Marcas Digitales. Curso online autoasistido. Duración: Diecinueve clases.
+                    </div>
+                    <!-- Ítem 8 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/fotos-premium/empresario-que-trabaja-datos-graficos-documentos-hoja-calculo-analisis-linea-panel-control-proyectos-microsoft-excel-contabilidad-digital_36325-4558.jpg?semt=ais_hybrid&w=740&q=80" alt="Excel">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">Excel</h3>
+                        <p class="text-gray-400">Domina Excel, desde lo básico hasta lo profesional. Curso online autoasistido. <br>Duración: Once clases.
+                    </div>
+                    <!-- Ítem 9 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/foto-gratis/cerrar-persona-sonriente-sala-conferencias_23-2149085987.jpg?semt=ais_hybrid&w=740&q=80" alt="Icono Liderazgo personal">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">Liderazgo Personal</h3>
+                        <p class="text-gray-400">Desarrolla habilidades personales y profesionales. Curso online autoasistido. <br>Duración: Doce clases.
+                    </div>
+                <!-- Ítem 10 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/foto-gratis/collaje-antecedentes-programacion_23-2149901776.jpg?semt=ais_hybrid&w=740&q=80" alt="Icono HTML">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">HTML</h3>
+                        <p class="text-gray-400">Crea tu primera estructura web desde cero. Curso online autoasistido. <br>Duración: Seis clases.
+                    </div>
+                    <!-- Ítem 11 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/free-photo/programming-background-with-person-working-with-codes-computer_23-2150010125.jpg?semt=ais_hybrid&w=740&q=80" alt="Icono CSS">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">CSS</h3>
+                        <p class="text-gray-400">Diseño web moderno, responsive y profesional. Curso online autoasistido. <br>Duración: Trece clases.
+                    </div>
+                    <!-- Ítem 12 -->
+                    <div class="service-card bg-gray-800 p-6 rounded-xl shadow-xl border border-gray- 700 hover:border-blue-500 transition duration-300">
+                        <img src="https://img.freepik.com/vector-gratis/concepto-pagina-destino-compras-linea_23-2148529359.jpg?semt=ais_hybrid&w=740&q=80" alt="Icono Primera página web">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">Desarrolla tu Primer Sitio Web</h3>
+                        <p class="text-gray-400">Crea tu primera web paso a paso, sin conocimientos previos. Curso online autoasistido. Duración: Nueve clases.
+                    </div>    
+                </div>
+        </section>
+         <!-- Nuevo formulario de contacto -->
+        <section id="contacto" class="py-20 px-6 bg-slate-900/50">
+        <div class="max-w-xl mx-auto">
+            <form id="contactForm" class="glass-card p-10 rounded-3xl shadow-2xl">
+                <h2 class="text-3xl font-bold mb-8 text-center">Contáctanos</h2>
+                <div class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-400 mb-2">Nombre Completo</label>
+                        <input type="text" id="name" required class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500 transition">
+                    </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-400 mb-2">Correo Electrónico</label>
+                    <input type="email" id="email" required class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500 transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-400 mb-2">WhatsApp</label>
+                    <input type="text" id="text" required class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500 transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-400 mb-2">Mensaje</label>
+                    <textarea id="message" rows="4" required class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500 transition"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-4 bg-gradient-to-r from-blue-600 to-blue-500 text-white font-bold rounded-xl hover:shadow-lg hover:shadow-blue-500/20 transition-all">
+                    Enviar mensaje
+                </button>
+            </div>
+        </form>
+    </div>
+</section>
+    </main>
+    <footer id="contact" class="bg-gray-900 py-10 text-center text-gray-400 text-sm border-t border-gray- 700 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Contenedor Flex para la distribución de elementos del footer -->
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                <!-- Columna de Derechos de Autor -->
+                <p>&copy; 2025 <span class="text-blue-400">Marcelo Molina</span> WEB. Todos los derechos
+                <!-- Columna de Enlaces Rápidos (Flexbox para la fila) -->
+                <nav class="footer-nav">
+                    <ul class="flex space-x-4 text-sm font-medium">
+                        <li><a href="#privacy" class="hover:text-white transition duration-150">Política de Privacidad</a></li>
+                        <li><a href="#terms" class="hover:text-white transition duration- 150">Términos de  Uso</a></li>
+                        <li><a href="#sitemap" class="hover:text-white transition duration- 150">Mapa del Sitio</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

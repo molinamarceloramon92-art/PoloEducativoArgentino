@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y5P3FQ4YJZ"></script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-Y5P3FQ4YJZ');
+        </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polo Educativo Argentino</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+    <style>
+
+        /* 1. Reseteo Universal: Aplica el modelo de caja moderno */
+        /* Usa el selector universal (*) y los pseudoelementos (::before, ::after) */
+        *,
+        *::before, *::after {
+            box-sizing: border-box; /* ¡La clave de la Clase 2! */ margin: 0;
+            padding: 0;
+        }
+
+        
+        /* NUEVA SECCIÓN: Definición de Variables Globales */
+        :root {
+        /* Paleta de Colores del Diseño */ --color-fondo-principal: #1a202c; /* Gris oscuro / Fondo */ --color-texto-claro: #edf2f7; 
+        /* Texto principal */ 
+        /* Azul para botones y acentos */ --color-secundario-hover: #58a6ff; /* Azul para efecto hover */
+        /* Tipografías */ --font-body: "Inter", sans-serif; --font-heading: 'Playfair Display', serif; /* O la que haya elegido */
+        } 
+        /* 2. Estilos Globales: Aplicar Variables */ body {
+        font-family: var(--font-body); /* Usar variable para el cuerpo */
+        background-color: var(--color-fondo-principal);
+        color: var(--color-texto-claro);
+        }
+
+        /* 3. Estilos Específicos para Títulos (H1, H2) */ h1, h2, h3 {
+            font-family: var(--font-heading); /* Aplicar la nueva fuente a los títulos */
+        } 
+        /* 4. Estilos de Botón: Aplicar Variables */
+            .btn-primary {
+            background-color: var(--color-primario-azul); /* Aplicar azul primario */ transition:
+            background-color 0.3s ease;
+        } 
+            .btn-primary:hover { background-color: var(--color-secundario-hover); /* Aplicar hover */ }
+
+        
+
+        .hero-content h1::after {
+            content: ""; /* Obligatorio, incluso vacío */
+            display: block; /* Convertir la línea en un bloque para darle ancho */width: 100px;
+            height: 4px;
+            background-color: #3182ce; /* Color azul primario */
+            margin: 10px auto 0 auto; /* Centrar la línea debajo del título */ border-radius: 2px;
+            }
+
+            /* 2. Estilos Globales (tomados de la Clase 1 y ajustados) */ 
+             body {
+                font-family: var(--font-body);
+                background-color: var(--color-fondo-principal); color:
+                var(--color-texto-claro);
+            }
+            .dropdown:hover .dropdown-menu { display: block; opacity: 1; transform: translateY(0); }
+            .dropdown-menu {
+                display: none;
+                opacity: 0;
+                transform: translateY(10px);
+                transition: all 0.3s ease;
+            } 
+            .glass-card {
+                background: rgba(30, 41, 59, 0.7);
+                backdrop-filter: blur(12px);
+                border: 1px solid rgba(255, 255, 255, 0.1);
+}
+            header, footer {
+                width: 100%;
+            } 
+            /* 3. Estilos Específicos para el Botón (Uso de Pseudoclase :hover) */
+            .btn-primary {
+                transition: background-color 0.3s ease;
+            }.btn-primary:hover {
+                background-color: #58a6ff;
+            } 
+            /* 4. Ejemplo de Pseudoelemento: Línea decorativa debajo del H1 */
+            .hero-content h1::after {
+                content: ""; /* Obligatorio: la línea no tiene texto, pero debe existir */ display: block;
+                width: 100px;
+                height: 4px;
+                background-color: #3182ce;
+                margin: 10px auto 0 auto; /* 10px de margen superior, centrado horizontalmente */ border-radius: 2px;
+            } 
+            /* 5. Estilos de Paginación */
+            .hero-pagination span { 
+                display: inline-block;width: 10px;
+                height: 10px;
+                background-color: #555;
+                border-radius: 50%;
+                margin: 0 4px; cursor:
+                pointer;
+            }
+            .hero-pagination span:first-child {
+                background-color: #c9d1d9;
+            }
+
+            /* 6. Media Query NATIVA: Ajustes para Móviles Pequeños */
+            /* Se aplica cuando el ancho máximo de la pantalla es 640px (breakpoint 'sm' de Tailwind) */
+            @media screen and (max-width: 640px) {
+                /* Ajuste el tamaño del texto del logo en pantallas muy pequeñas */
+                .logo {
+                    font-size: 1.1rem !important; /* El !important es para forzar la sobrescritura */ letter-spacing: normal !important;
+                } 
+                /* Ocultar el ícono de búsqueda completamente en móviles pequeños si es necesario */
+                .search-icon { display: none;
+                }
+            }
+
+            #menu-btn-img {
+                width: 45px;
+                height: 45px;
+                object-fit: cover;
+                border-radius: 8px;
+                transition: transform 0.3s ease;
+                border: 2px solid rgba(49, 130, 206, 0.5);
+            } 
+
+            /* Estilo para cuando el menú móvil está activo */
+            #mobile-menu.active {
+                display: block;
+                animation: slideDown 0.3s ease forwards;
+            } 
+            
+            @keyframes slideDown {
+                from { opacity: 0; transform: translateY(-10px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+              
+    </style>
+</head>
+<body class="antialiased">
+    <header class="bg-gray-900 shadow-lg sticky top-0 z-10">
+        <div class="header-container max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <div class="logo text-xl font-bold text-white tracking-wider">
+                                <span class="text-blue-500">POLO EDUCATIVO</span> ARGENTINO
+            </div>
+            <nav class="main-nav hidden md:block">
+                <!-- Navegación Principal sticky -->
+                <nav class="sticky main-nav hidden md:block">
+                    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                        <!-- (puede ir logo aquí si quieres) -->
+                        <!-- CONTENEDOR DE LOS LINKS -->
+                        <div class="flex items-center gap-8">
+
+                            <!-- Inicio -->
+                            <div class="relative dropdown group py-4">
+                                <a href="about.html" class="text-slate-300 hover:text-blue-400 transition flex items-center gap-1">
+                                    Home
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </a>
+                                <ul class="dropdown-menu absolute left-0 mt-2 w-48 bg-slate-800 rounded-xl shadow-2xl border border-slate-700 py-2">
+                                    <li><a href="about.html" class="block px-4 py-2 hover:bg-slate-700 transition">Misión - Visión</a></li>
+                                    <li><a href="about.html" class="block px-4 py-2 hover:bg-slate-700  transition">Nuestro Equipo</a></li>
+                                </ul>
+                        </div>
+
+                        <!-- About -->
+                        <div class="relative dropdown group py-4">
+                            <a href="about.html" class="text-slate-300 hover:text-blue-400 transition flex items-center gap-1">
+                                About
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </a>
+                            <ul class="dropdown-menu absolute left-0 mt-2 w-48 bg-slate-800 rounded-xl shadow-2xl border border-slate-700 py-2">
+                                <li><a href="index.html" class="block px-4 py-2 hover:bg-slate-700 transition">Recursos</a></li>
+                                <li><a href="index.html" class="block px-4 py-2 hover:bg-slate-700 transition">Blog</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- Services -->
+                        <a href="index.html#services" class="text-gray-300 hover:text-blue-400 transition duration-150 p-2 rounded-lg">Services</a>
+                        
+                        <!-- Contact -->
+
+                        <a href="index.html#contact" class="text-gray-300 hover:text-blue-400 transition duration-150 p-2 rounded-lg">Contact</a>
+                    </div>
+                    
+                
+
+                
+                </nav>
+            </nav>
+                
+            <!-- Buscador y Botón Móvil -->
+            <div class="flex items-center gap-4">
+                <div class="hidden sm:flex items-center bg-slate-800/50 border border-slate-700 rounded-full px-3 py-1">
+                    <input type="text" placeholder="Buscar..." class="bg-transparent border-none outline-none text-xs w-24 text-white">
+                    <button class="text-slate-400 hover:text-blue-400">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </button>
+                </div>
+                <!-- Botón Menú Hamburguesa (Imagen) -->
+                <button id="menu-toggle" class="md:hidden focus:outline-none">
+                    <img id="menu-btn-img"
+                        src="https://images.unsplash.com/photo-1593062096033-9a26b09da705?q=80&w=100&auto=format&fit=crop"
+                        alt="Menú">
+                </button>
+            </div>
+         </div>
+         <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-t border-slate-800">
+            <div class="px-6 py-6 space-y-4">
+                <a href="index.html" class="block text-xl font-bold text-white border-b border-slate-800 pb-2">Home</a>
+                <a href="about.html" class="block text-xl font-bold text-blue-400 border-b border-slate-800 pb-2">About</a>
+                <div class="pl-4 space-y-2 border-l-2 border-blue-500">
+                    <a href="#" class="block text-slate-400 hover:text-white">Misión - Visión</a>
+                    <a href="#" class="block text-slate-400 hover:text-white">Nuestro Equipo</a>
+                </div>
+                <a href="index.html#services" class="block text-xl font-bold text-white border-b border-slate-800   pb-2">Servicios</a>
+                <a href="index.html#contact" class="block text-xl font-bold text-white border-b border-slate-800    pb-2">Contacto</a>
+            </div>
+        </div>
+        </header>
+    <Main>
+        <!-- Sección Historia -->
+        <section id="historia" class="py-20 px-6 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="aspect-video rounded-3xl overflow-hidden shadow-2xl border border-slate-700">
+                        <img
+        src="https://img.freepik.com/foto-gratis/diligentes-chicas-trabajando-proyecto_23-2147666742.jpg?semt=ais_hybrid&w=740&q=80"
+        alt="Estudiante adulto" class="w-full h-full object-cover">
+            </div>
+            <!-- Decoración -->
+            <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-blue-500/20 rounded-full blur-3xl"></div>
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold mb-6"></h2>
+                <p class="text-slate-400 mb-6 leading-relaxed">
+                Polo Educativo Argentino te conecta con instituciones educativas de nivel secundario, terciario, universitario e institutos de capacitación laboral, para democratizar la educación y federalizar el conocimiento.
+                </p>
+                
+                <h3 class="text-3xl font-bold mb-6">Misión</h3>
+                <p class="text-slate-400 mb-6 leading-relaxed">
+                Conectar a las personas con educación de calidad, eliminando las distancias a través de la tecnología. Trabajamos para acercar la oferta de las grandes ciudades a cada rincón del país.
+                </p>
+                <h3 class="text-3xl font-bold mb-6">Visión</h3>
+                <p class="text-slate-400 mb-8 leading-relaxed">
+                Construir una sociedad con igualdad de oportunidades, donde el deseo de aprender no esté limitado por la distancia, impulsando una comunidad más justa y capacitada.
+                </p>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="glass-card p-4 rounded-2xl">
+                    <p class="text-3xl font-extrabold text-blue-400">5000+</p>
+                    <p class="text-xs text-slate-500 uppercase font-bold">Egresados en Rio Cuarto y zona de influencia</p>
+                    </div>
+                    <div class="glass-card p-4 rounded-2xl">
+                    <p class="text-3xl font-extrabold text-emerald-400">25+</p>
+                    <p class="text-xs text-slate-500 uppercase font-bold">Años de experiencia en Educación a Distancia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+            <!-- Sección Equipo -->
+            <section id="equipo" class="py-24 bg-slate-900/40 px-6">
+                <div class="max-w-7xl mx-auto text-center">
+                    <h2 class="text-4xl font-bold mb-16">Instituciones Educativas Representadas</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                        <!-- Miembro 1 -->
+                        <div class="group">
+                            <div class="glass-card p-8 rounded-[2rem] transition-all hover:-translate-y-2 hover:border-blue-500/50">
+                                <div class="w-32 h-32 mx-auto mb-6 relative">
+                                <img
+                src="https://institutosanignacio.com/wp-content/uploads/2021/12/IMA_San-Ignacio_VV_POS_R.png" alt="CEO"
+                class="rounded-2xl shadow-lg">
+                                <div class="absolute inset-0 rounded-2xl border-2 border-blue-500/30 group-hover:scale-110 transition duration-300"></div>
+                                </div>
+                                <h3 class="text-2xl font-bold">Instituto San Ignacio</h3>
+                                <p class="text-400 font-semibold text-sm mb-4">Córdoba</p>
+                                <p class="text-slate-400 text-sm leading-relaxed">Secundario a distancia para jóvenes y adultos.</p>
+                            </div>
+                        </div>
+                        <!-- Miembro 2 -->
+                        <div class="group">
+                            <div class="glass-card p-8 rounded-[2rem] transition-all hover:-translate-y-2 hover:border-emerald-500/50">
+                                <div class="w-32 h-32 mx-auto mb-6 relative">
+                                <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZpQbtcLxKOvJQtTqziSsX7qyM1ST4h4roqA&s" alt="CTO"
+                class="rounded-2xl shadow-lg">
+                                    <div class="absolute inset-0 rounded-2xl border-2 border-emerald-500/30 group-hover:scale-110 transition duration-300"></div>
+                                    </div>
+                                    <h3 class="text-2xl font-bold">Instituto Nueva Generación</h3>
+                                    <p class="text-400 font-semibold text-sm mb-4">Chaco</p>
+                                    <p class="text-slate-400 text-sm leading-relaxed">Cursos online con clases en vivo.</p>
+                            </div>
+                        </div>
+                        <!-- Miembro 3 -->
+                        <div class="group">
+                            <div class="glass-card p-8 rounded-[2rem] transition-all hover:-translate-y-2 hover:border-purple-500/50">
+                                <div class="w-32 h-32 mx-auto mb-6 relative">
+                                <img src="https://aulaformat.com.ar/ingresar/format.png"
+alt="Designer" class="rounded-2xl shadow-lg">
+                                <div class="absolute inset-0 rounded-2xl border-2 border-purple-500/30 group-hover:scale-110 transition duration-300"></div>
+                                </div>
+                                <h3 class="text-2xl font-bold">Instituto Format</h3>
+                                <p class="text-400 font-semibold text-sm mb-4">Chaco</p>
+                                <p class="text-slate-400 text-sm leading-relaxed">Cursos online autoasistidos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            <!-- CTA Final -->
+            <section class="py-20 px-6">
+                <div class="max-w-4xl mx-auto glass-card p-12 rounded-[3rem] text-center border-blue-500/20">
+                <h2 class="text-3xl font-bold mb-6">¿Estas listo para construir tu futuro?</h2>
+                <p class="text-slate-400 mb-8">Nosotros estamos listos para ayudarte a concretar tus metas.
+                </p>
+                <a href="index.html#contacto" class="inline-block px-10 py-4 bg-white text-slate-900 font-extrabold rounded-2xl hover:bg-blue-400 hover:text-white transition-all shadow-xl shadow-white/5"> Contáctanos hoy
+                </a>
+            </div>
+        </section>
+        
+    </main>
+    <footer id="contact" class="bg-gray-900 py-10 text-center text-gray-400 text-sm border-t border-gray- 700 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Contenedor Flex para la distribución de elementos del footer -->
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                <!-- Columna de Derechos de Autor -->
+                <p>&copy; 2025 <span class="text-blue-400">Marcelo Molina</span> WEB. Todos los derechos
+                <!-- Columna de Enlaces Rápidos (Flexbox para la fila) -->
+                <nav class="footer-nav">
+                    <ul class="flex space-x-4 text-sm font-medium">
+                        <li><a href="#privacy" class="hover:text-white transition duration-150">Política de Privacidad</a></li>
+                        <li><a href="#terms" class="hover:text-white transition duration- 150">Términos de  Uso</a></li>
+                        <li><a href="#sitemap" class="hover:text-white transition duration- 150">Mapa del Sitio</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Lógica para el menú hamburguesa
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuToggle = document.getElementById('menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            menuToggle.addEventListener('click', () => {
+                // Alternar la clase 'hidden' de Tailwind
+                mobileMenu.classList.toggle('hidden');
+                // Alternar nuestra clase de animación personalizada
+                mobileMenu.classList.toggle('active');
+            });
+
+            // Cerrar menú al hacer clic en un enlace
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
